@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/itemBrawler"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="#387D35"
+    android:padding="12dp">
+
+    <!-- Imatge del Brawler -->
+
+    <ImageView
+        android:id="@+id/imgBrawler"
+        android:layout_width="85dp"
+        android:layout_height="85dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Imatge del Brawler"
+        tools:src="@android:drawable/ic_menu_gallery" />
+
+
+    <!-- Informació del Brawler -->
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNumero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            tools:text="Núm. 002" />
+
+        <TextView
+            android:id="@+id/tvNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            tools:text="Nita" />
+
+        <TextView
+            android:id="@+id/tvRaresa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            tools:text="Raresa: Especial" />
+
+        <TextView
+            android:id="@+id/tvClasse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            tools:text="Classe: Destructora" />
+
+        <TextView
+            android:id="@+id/tvVida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            tools:text="Vida: 8000" />
+
+    </LinearLayout>
+
+
+    <!-- Estrella de favorit -->
+
+    <ImageView
+        android:id="@+id/imgFavorit"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:src="@android:drawable/btn_star_big_off"
+        android:contentDescription="Marcar com a favorit"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>

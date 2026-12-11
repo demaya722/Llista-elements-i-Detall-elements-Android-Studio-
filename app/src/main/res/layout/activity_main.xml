@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#14254B"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Títol de l'aplicació -->
+
+    <TextView
+        android:id="@+id/tvTitol"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="BRAWLDEX"
+        android:textColor="#FFDA38"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+
+    <!-- Filtres de raresa i classe -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Raresa"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+            <Spinner
+                android:id="@+id/spRaresa"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#FFFFFF"
+                android:contentDescription="Filtrar per raresa" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Classe"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+            <Spinner
+                android:id="@+id/spClasse"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#FFFFFF"
+                android:contentDescription="Filtrar per classe" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <!-- Mostrar només els favorits -->
+
+    <CheckBox
+        android:id="@+id/cbFavorits"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Mostrar només els favorits"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:buttonTint="#FFDA38" />
+
+
+    <!-- Ordenar els Brawlers -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:text="Ordenar per:"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <Spinner
+            android:id="@+id/spOrdenar"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFFFFF"
+            android:contentDescription="Ordenar Brawlers" />
+
+    </LinearLayout>
+
+
+    <!-- Llista de Brawlers -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvBrawlers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="12dp"
+        android:scrollbars="vertical" />
+
+
+    <!-- Botó per jugar -->
+
+    <Button
+        android:id="@+id/btnJugar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#FFDA38"
+        android:text="JUGAR"
+        android:textColor="#14254B"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
